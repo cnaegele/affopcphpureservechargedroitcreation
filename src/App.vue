@@ -4,7 +4,7 @@
     <div class="instructions">
       L'employé choisi doit faire partie de l'unité choisie.<br>
       Exception pour l'unité OPC-Architecture, on peut choisir un employe de OPC-Administratif.<br>
-      L'ajout et suppression dans le groupe de sécurité AffExTrvEtapeFTReserveGestion est gérée avec cette interface
+      L'ajout et suppression dans le groupe de sécurité AffExTrvEtapeFTReserveGestion est géré avec cette interface
     </div>
   </header>
 
