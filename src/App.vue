@@ -1,6 +1,11 @@
 <template>
   <header>
     <h2>Gestion des droits de création des réserves et charges au permis d'habiter / utiliser</h2>
+    <div class="instructions">
+      L'employé choisi doit faire partie de l'unité choisie.<br>
+      Exception pour l'unité OPC-Architecture, on peut choisir un employe de OPC-Administratif.<br>
+      L'ajout et suppression dans le groupe de sécurité AffExTrvEtapeFTReserveGestion est gérée avec cette interface
+    </div>
   </header>
 
   <main>
@@ -39,5 +44,10 @@ const lesData = data()
 </script>
 
 <style scoped>
-
+.instructions {
+  margin: 0.5rem 0 1rem;
+  font-size: 1rem;
+  font-weight: normal;
+  line-height: 1.5;
+}
 </style>
